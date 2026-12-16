@@ -11,6 +11,8 @@
 
 *End-to-end NLP classification pipeline categorizing 2,225 FlipItNews articles across Business, Entertainment, Politics, Sports, and Technology verticals.*
 
+
+**Live Streamlit App:** [https://pritampalit-official-flipitnews-nlp-classification-app-jydqcw.streamlit.app/](https://pritampalit-official-flipitnews-nlp-classification-app-jydqcw.streamlit.app/)
 </div>
 
 ---
